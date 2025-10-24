@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estudando HTML</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Quiz interativo para programadores</h1>
+        <p>Testes seus conhecimoentos em programação!</p> 
+    </header>
+        <main>
+            <section>
+                <h2>Sobre esse quiz</h2>
+                <p><strong>Esse quiz</strong> foi desenvolvido para ajudar programadores a testarem seus conhecimentos em diversas <strong>linguagens de programação</strong>. <br>Cada pergunta é cuidadosamente elaborada para desafiar e aprimorar <em>suas habilidades</em>.</p>
+                <p>Você verá questões  sobre. <abbr title="HiperText Markup Language">HTML</abbr> e <abbr title="Cascading Style Sheets">CSS</abbr></p>
+                
+            </section>
+            <!-- pergunta 1-->
+            <section>
+<h2>Pergunta 1: Qual linguagem é usada para estruturar paginas web?</h2>
+
+  <form>
+    <input type="radio"value= "python" id="p1a" name="pergunta1">
+    <label for="p1a">Python</label> <br> 
+    <input type="radio"value= "HTML" id="p1b" name="pergunta1">
+    <label for="p1a">HTML</label> <br> 
+    <input type="radio"value= "Java" id="p1c" name="pergunta1">
+    <label for="p1a">Java</label> <br> 
+    <input type="radio"value= "C++" id="p1d" name="pergunta1">
+    <label for="p1a">C++</label> <br>  
+  </form>
+
+            </section>
+            <!--pergunta 2: texto -->
+            <section>
+                <h2>Pergunta 2: Na URL https://www.google.com o trecho "google.com" é o </h2>
+                <form>
+                    <input type="text" id="p2" name="pergunta2" placeholder="Digite sua resposta">
+                </form>
+               
+            </section>
+            <!--pergunta 3: senha-->
+            <section>
+                <h2>Pergunta 2: Escreva um exemplo de senha forte</h2>
+                <form> 
+                    <input type="password" name="pergunta3" id="p3" placeholder="Digite sua senha">
+                </form>
+            </section>
+            <!--Pergunta 4: data-->
+            <section>
+                <h2>
+                Pergunta 4: Qual a data de lançamento do HTML?</h2>
+            <form>
+                <input type="date" name="pergunta4" id="p4">
+            </form>
+            </section>
+            <!--pergunta 5: seleção múltipla-->
+            <section>
+                <h2>Pergunta 5: Quais dessas tecnologias são consideradas linguagens de programação? </h2>
+                 
+                <input type="checkbox" id="p5a" name="pergunta5" value="HTML">
+                <label for="p5a">HTML</label>
+                <input type="checkbox" id="p5b" name="pergunta5" value="Assembly">
+                <label for="p5b">Assembly</label>
+                <input type="checkbox" id="p5c" name="pergunta5" value="Ruby">
+                <label for="p5c">Ruby</label>
+                <input type="checkbox" id="p5d" name="pergunta5" value="Java">
+                <label for="p5d">Java</label>
+
+
+            </section>
+            <!--perguntra 6: upload de arquivo-->
+            <section>
+                <h2>Pergunta 6: Faça o upload de um arquivo contendo código HTML</h2>
+                <form> 
+                    <input type="file" name="pergunta6" id="p6" value="p6">
+                </form>
+            </section>
+            <!--pergunta 7: menu suspenso -->
+            <section>
+               <h2>Pergunta 7: Selecione o atributo do input que define seu tipo:</h2> 
+               <form> 
+                <select name="pergunta7" id="p7">
+                    <option value="id">id</option>
+                    <option value="placeholder">placeholder</option>
+                    <option value="type">type</option>
+                    </select>
+
+                    
+               </form>
+            </section>
+            <!--pergunta 8:imagem-->
+            <section>
+                <h2>Qual linguagem de preogramação é representada pelo logotipo abaixo?</h2>
+                <figure>
+                <img src="icons8-logo-java-coffee-cup-96.png" alt="Logotipo de uma linguagem de programaçao">
+                <figcaption>Figura 1: Logotipo de uma linguagem de programação</figcaption>
+             </figure>
+                <input type="text" name="pergunta 8" id="p8" placeholder="Digite sua resposta">
+            </section>
+            <!--tabela de pontuações-->
+            <section>
+                <h2>Tabela de Pontuação</h2>
+                <table border="1">
+                  <thead> 
+                    <tr>
+                        <th>Pontuação</th>
+                        <th>Avaliação</th>
+                    </tr>
+                  </thead>
+
+                    <tbody>
+                    <tr>
+                        <td>0-2</td>
+                        <td>Não desista!</td>
+                     </tr>
+                     <tr>
+                        <td>3-4</td>
+                        <td>Você ainda precisa melhorar.</td>
+                     </tr>
+                     <tr>
+                        <td>5-7</td>
+                        <td>Bom, está indo bem</td>
+            
+                     </tr>
+                     <tr>
+                        <td>7-10</td>
+                        <td>Está ótimo, parabéns</td>
+                     </tr>
+                     </tbody>
+                     <tfoot>
+                        <tr>
+                            <td colspan="2">
+                               Boa sorte na proxima! 
+                            </td>
+                        </tr>
+                     </tfoot>
+            </section>
+            <!--Listas de respostas-->
+            <section>
+                <h2>Verifique suas respostas</h2>
+                <details>
+                    <summary>Clique aqui para ver as respostas do quiz</summary>
+                <ol>
+                    <li>HTML</li>
+                    <li>Domínio</li>
+                    <li>Ab45%#bv</li>
+                    <li>1991</li>
+                    <li>Java, Assembly, Ruby</li>
+                    <li>Arquivo deve ter extensão .html</li>
+                    <li>type</li>
+                    <li>Java</li>
+                </ol>
+                </details>
+            </section>
+            <!--formulario de feedback-->
+            <section>
+                <h2>Nos de o seu feedback</h2>
+                <form>
+                    <fieldset> <!--cria uma borda envolta das tags-->
+                        <legend>Informações de contato</legend><!--aparece dentro da linha do fieldset-->
+                    <label for="name">Nome:</label> <br>
+                    <input type="text" id="name" name="name" placeholder="Seu nome"> <br>
+                    <label for="email">Email:</label> <br>
+                    <input type="email" id="email" name="email" placeholder="Seu Email"> <br>
+                    <label for="comments">Comentários:</label> <br>
+                    <textarea name="comentarios" id="comentarios" rows="4" cols="50" placeholder="Digite seu comentário aqui"></textarea>
+                    <button onclick="alert('Feedback enviado')">Envie o feedback</button>
+                    </fieldset><!--cria uma borda envolta das tags-->
+                </form>
+            </section>
+        </main>
+    <footer>
+        <p class="par-foot">&copy;Quiz de pogramadores. Todos os direitos reservados</p> <br>
+        <p class="par-foot">Para conhecer outros quizzes <a href="pagina2index.html" target="_blank">clique aqui</a></p>
+    </footer>
+</body>
+</html>
